@@ -22,9 +22,8 @@ const TarjetaPregunta = () => {
   const indiceSeleccionado = respuestaDelUsuario?.indiceSeleccionado ?? null;
   const esCorrecta = respuestaDelUsuario?.esCorrecta ?? false;
 
-  const letraCorrecta = String.fromCharCode(
-    65 + preguntaActual.respuestaCorrecta
-  );
+  const indiceCorrecto = preguntaActual.respuestaCorrecta - 1;
+  const letraCorrecta = String.fromCharCode(65 + indiceCorrecto);
 
   const manejarSeleccion = (indice: number) => {
     if (yaRespondio) return;
@@ -64,14 +63,14 @@ const TarjetaPregunta = () => {
             texto={opcion}
             indice={indice}
             estaSeleccionada={indice === indiceSeleccionado}
-            esCorrecta={indice === preguntaActual.respuestaCorrecta}
+            esCorrecta={indice === indiceCorrecto}
             mostrarCorreccion={yaRespondio}
             onSeleccionar={() => manejarSeleccion(indice)}
           />
         ))}
       </section>
 
-      <div className="min-h-3.5rem text-base md:text-lg">
+      <div className="min-h-[3.5rem] text-base md:text-lg">
         {yaRespondio && (
           <>
             {esCorrecta ? (

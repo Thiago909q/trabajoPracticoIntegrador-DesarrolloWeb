@@ -56,7 +56,8 @@ export const QuizProvider = ({ children }: { children: ReactNode }) => {
   const registrarRespuesta = (indiceOpcion: number) => {
     if (!preguntaActual || estado.quizFinalizado) return;
 
-    const esCorrecta = indiceOpcion === preguntaActual.respuestaCorrecta;
+    const indiceCorrecto = preguntaActual.respuestaCorrecta - 1;
+    const esCorrecta = indiceOpcion === indiceCorrecto;
 
     setEstado((prev) => {
       const respuesta: RespuestaUsuario = {

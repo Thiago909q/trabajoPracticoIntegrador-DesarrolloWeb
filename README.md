@@ -32,6 +32,6 @@ Tailwind CSS
 
 Descripción del proyecto
 
-Este proyecto implementa una aplicación web de tipo cuestionario. El usuario puede comenzar un quiz, avanzar pregunta por pregunta y seleccionar entre distintas opciones. Cada respuesta ofrece retroalimentación inmediata indicando si es correcta o incorrecta. Al finalizar, se presenta una pantalla de resultados que muestra el puntaje total, el porcentaje de aciertos y un resumen detallado de cada respuesta.
+Este proyecto consta de una aplicación web de tipo cuestionario en el cual respondes preguntas sobre Html, Css, Javascript y React. El usuario puede comenzar el quiz, avanzar pregunta por pregunta y seleccionar entre distintas opciones. Cada respuesta ofrece retroalimentación inmediata indicando si es correcta o incorrecta. Al finalizar, se presenta una pantalla de resultados que muestra el puntaje total, el porcentaje de aciertos y un resumen detallado de cada respuesta.
 
 Las preguntas se gestionan mediante un archivo JSON y el estado global del quiz se administra usando un contexto personalizado. El diseño está construido con Tailwind CSS

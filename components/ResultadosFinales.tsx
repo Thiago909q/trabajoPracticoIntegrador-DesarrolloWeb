@@ -44,6 +44,11 @@ const ResultadosFinales = () => {
             const indiceSel = respuesta?.indiceSeleccionado ?? null;
             const esCorrecta = respuesta?.esCorrecta ?? false;
 
+            const indiceCorrecto = Math.min(
+              Math.max(pregunta.respuestaCorrecta - 1, 0),
+              pregunta.opciones.length - 1
+            );
+
             return (
               <article
                 key={pregunta.id}
@@ -64,7 +69,7 @@ const ResultadosFinales = () => {
                 </p>
                 <p className="text-xs md:text-sm text-emerald-300">
                   Respuesta correcta:{' '}
-                  {pregunta.opciones[pregunta.respuestaCorrecta]}
+                  {pregunta.opciones[indiceCorrecto]}
                 </p>
 
                 <p
