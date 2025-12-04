@@ -1,0 +1,124 @@
+{
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "En HTML, ¿qué elemento es el más adecuado para representar el contenido principal de una página?",
+      "opciones": [
+        "<main>",
+        "<section>",
+        "<div>",
+        "<article>"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "<main> rodea el contenido principal único del documento."
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Qué atributo de una etiqueta <img> es obligatorio para mejorar la accesibilidad?",
+      "opciones": [
+        "srcset",
+        "loading",
+        "title",
+        "alt"
+      ],
+      "respuestaCorrecta": 4,
+      "explicacion": "El atributo alt describe la imagen para lectores de pantalla."
+    },
+    {
+      "id": 3,
+      "pregunta": "En CSS, ¿qué propiedad se utiliza para convertir un contenedor en un flex container?",
+      "opciones": [
+        "flex: container",
+        "display: flex",
+        "position: flex",
+        "layout: flex"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "display: flex convierte el contenedor en un flex container."
+    },
+    {
+      "id": 4,
+      "pregunta": "En un contenedor con display: flex y flex-direction: row, ¿qué propiedad distribuye el espacio horizontal entre los elementos?",
+      "opciones": [
+        "gap",
+        "align-items",
+        "justify-content",
+        "flex-wrap"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "justify-content controla el espacio a lo largo del eje principal."
+    },
+    {
+      "id": 5,
+      "pregunta": "En JavaScript, ¿qué método se usa para transformar cada elemento de un array y devolver un nuevo array?",
+      "opciones": [
+        "map",
+        "filter",
+        "forEach",
+        "reduce"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "map devuelve un nuevo array transformado elemento por elemento."
+    },
+    {
+      "id": 6,
+      "pregunta": "En JavaScript, ¿qué palabra clave se usa para declarar una constante cuyo valor no se puede reasignar?",
+      "opciones": [
+        "static",
+        "var",
+        "const",
+        "let"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "const declara un valor que no puede ser reasignado."
+    },
+    {
+      "id": 7,
+      "pregunta": "En React, ¿qué hook se utiliza para manejar estado dentro de un componente funcional?",
+      "opciones": [
+        "useReducer",
+        "useState",
+        "useEffect",
+        "useContext"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "useState permite manejar valores de estado locales."
+    },
+    {
+      "id": 8,
+      "pregunta": "En React, ¿cuándo se vuelve a renderizar un componente funcional?",
+      "opciones": [
+        "Cada vez que se mueve el mouse",
+        "Solo cuando cambia el DOM manualmente",
+        "Cuando cambian su estado o sus props",
+        "Solo la primera vez"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "React renderiza nuevamente cuando cambia estado o props."
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Cuál es una diferencia importante entre una función tradicional y una función flecha en JavaScript?",
+      "opciones": [
+        "Las funciones flecha no tienen su propio this",
+        "Las funciones tradicionales no pueden recibir parámetros",
+        "Las funciones flecha no pueden retornar valores",
+        "Las funciones flecha solo pueden usarse dentro de clases"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Las funciones flecha heredan this del contexto donde se crean."
+    },
+    {
+      "id": 10,
+      "pregunta": "En CSS, ¿qué propiedad define el espacio interno entre el contenido de un elemento y su borde?",
+      "opciones": [
+        "padding",
+        "gap",
+        "border-width",
+        "margin"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "padding define el espacio interno del elemento."
+    }
+  ]
+}
